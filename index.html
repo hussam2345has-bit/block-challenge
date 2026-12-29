@@ -1,1 +1,22 @@
-
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحدي المكعبات</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+        #board { display: inline-grid; grid-template-columns: repeat(3, 100px); gap: 10px; margin-top: 20px; }
+        .box { width: 100px; height: 100px; background-color: #3498db; cursor: pointer; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>لعبة المكعبات</h1>
+    <p>اضغط على المكعبات:</p>
+    <div id="board">
+        <div class="box" onclick="alert('أحسنت!')"></div>
+        <div class="box" onclick="alert('أحسنت!')"></div>
+        <div class="box" onclick="alert('أحسنت!')"></div>
+    </div>
+</body>
+</html>
